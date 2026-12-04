@@ -1,0 +1,26 @@
+
+# Virtual environments
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+# .env
+
+# IDE and editor settings
+# .vscode/
+# .idea/
+# .DS_Store
+
+# Generated evaluation outputs
+# eval/results/
+
+# Generated data and datasets
+# data/raw/ ...
+
+# Build files
+# dist/
+# build/
+# *.egg-info/
